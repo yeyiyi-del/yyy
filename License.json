@@ -16,14 +16,14 @@
     "UserCode": "0D89-A21E-8417-9A2A-8E53-8AD6-9C56-2B3C",
     "DeviceNumber": "DEV-5DD6-E745-129A",
     "MachineSerialNumber": "M2-6A33A9DA2EF572CCA2B99D631DBE9E88DE1213CBD24B6B9DB628FE2DDBEDE84A",
-    "AuthorizationTime": null,
-    "IsAuthorized": false,
+    "AuthorizationTime": "2027-02-20T23:59:59+08:00",
+    "IsAuthorized": true,
     "InstallCode": "CTMZPLIGUS",
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-03T13:58:58.532848+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-12-03T15:12:08.5087628+08:00",
+    "Signature": "KZE/Q6vu2YK//UMFRzXUsIjAuQO9iINJPoBSE/OwD3XB8elaAdXooxhbl4bwpC4gStPKwor1R1UUFglX5E7nxHv0cSTLdvRjqAPbEy1dw42+sIuEBTe2D+9/CcABghvFwrxGKh8sr+Tp8flLkd+of5zLb3K7jkrMY6FG1aZp8HoyP6ZCZ3r2j9vjixltCBJCgg1vbF73kP2vOvZCM2iUacvrk7f4QXoBlb9DzyobfmdqhNxct1SXdt2CtUdA3fh6XKjvFjr0jMuGZQxaecZ6pudRVXqlPDwufUYKOAeWcXG6QU3GZMQrGYtBBJzZ5Iw0GQ2/ZQE4cXSwjxaGKv3QnzJIoOu1SQzJR0GkDqNlKZuyp7EM/15rKPWnC3oNKpW7W7wWPiL5pHGM8w6pDuPGLqlDyEHUDCaeo7VwkH6CXcCEeoWSVbAPLy/bEKVASCnhmyhiNge7yvzEPwgJpTV+akZ42noT8q1U9PEU9b9zXkpAtj/yxBwkuA52Dpp4JsQW"
   },
   {
     "UserCode": "1D4A-C235-79A5-A95F-29E2-6722-89FB-1AA2",
