@@ -11,5 +11,21 @@
       "690F-A029-F04D-C46D-C0C5-6829-EB9D-10B4",
       "5D4C-5D80-6F3D-E18E-4AA7-6C52-F61A-5215"
     ]
+  },
+  {
+    "version": "",
+    "url": "",
+    "desc": "",
+    "installCode": "CTMZPLIGUS",
+    "versionType": "stable",
+    "testUserCodes": []
+  },
+  {
+    "version": "",
+    "url": "",
+    "desc": "",
+    "installCode": "CTMZPLIGUS",
+    "versionType": "required",
+    "testUserCodes": []
   }
 ]
