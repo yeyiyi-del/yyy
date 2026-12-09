@@ -1,5 +1,17 @@
 [
   {
+    "UserCode": "0887-67F7-2386-B326-F752-B7D9-FB47-4E74",
+    "DeviceNumber": "DEV-4CDF-D6AA-5523",
+    "MachineSerialNumber": "30f39d34-8e94-4481-a5c4-5a8ac431a1d0",
+    "AuthorizationTime": null,
+    "IsAuthorized": false,
+    "InstallCode": "SHILANTECH",
+    "IsLocked": false,
+    "LockReason": "",
+    "PolicyVersion": 1,
+    "UpdatedAt": "2026-12-09T09:24:43.4417581+08:00"
+  },
+  {
     "UserCode": "05BE-021A-1655-D196-C63A-8EE7-9741-5FB3",
     "DeviceNumber": "DEV-FBF3-7BEE-AD73",
     "MachineSerialNumber": "M2-02CF8348E5BFAD154E23045E990D983462EBECBE2CB3BCDB57666EABD39188EA",
@@ -9,8 +21,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-08T09:12:15.9391095+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-12-08T09:12:15.9391095+08:00"
   },
   {
     "UserCode": "798E-4DD1-038F-1C38-C1FA-BCFD-F17B-84DB",
@@ -22,8 +33,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-05T17:54:01.146035+08:00",
-    "Signature": "SfWXN/VGuC4Cegd0ibz/E12C7VRxDgq3qdeH7/yLfPYetfHPQjHowhds1h1dtrWvQpypU4yOvH4np8J7kUGe+hTrjH4SOvvKxnkroRTyk0P035UKt+GWoQQkXbeVV+IZ4cupdJt2ej80m+wtgop69hndQJDcyOXoyDYtABDivPudIQDLi71jKDdavGAFg6CGRrt5S/eh5M+emeOuvetWcy2GqpCSfWPtOepsxSBPIXt7a17D/JDoPtFzeLgmQBgJN3bWG5v3F0cNDyQ4vHwHW1eDvnmED9Z/njL1/Xk1R77D89xR6FOVB+DydGyzS9KOZfymVRyDGu6oofDp308OkT9VfeOPNtLrxKJscopfVJwmI+9H4dsVT8RekOyJneMSWPwDswrOBtgtdXi8hKaJzmP/hiwe6L7HxxhG8Wes7Yx1asPdaK8hgybAP2h7YGjIGHeulMhAQbP13cb91b4PyI4w8F4Tbw9wj3RNQRV2L4+fWuP6WdVj8kjkc8Begi1g"
+    "UpdatedAt": "2026-12-05T17:54:01.146035+08:00"
   },
   {
     "UserCode": "0CBE-194C-5B94-46E2-6E1D-1277-D49C-438C",
@@ -35,8 +45,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-04T14:17:55.8106402+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-12-04T14:17:55.8106402+08:00"
   },
   {
     "UserCode": "E796-20FB-5098-710B-8745-C58E-6D34-351C",
@@ -48,8 +57,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-03T14:46:21.8138842+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-12-03T14:46:21.8138842+08:00"
   },
   {
     "UserCode": "0D89-A21E-8417-9A2A-8E53-8AD6-9C56-2B3C",
@@ -61,8 +69,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-03T15:12:08.5087628+08:00",
-    "Signature": "KZE/Q6vu2YK//UMFRzXUsIjAuQO9iINJPoBSE/OwD3XB8elaAdXooxhbl4bwpC4gStPKwor1R1UUFglX5E7nxHv0cSTLdvRjqAPbEy1dw42+sIuEBTe2D+9/CcABghvFwrxGKh8sr+Tp8flLkd+of5zLb3K7jkrMY6FG1aZp8HoyP6ZCZ3r2j9vjixltCBJCgg1vbF73kP2vOvZCM2iUacvrk7f4QXoBlb9DzyobfmdqhNxct1SXdt2CtUdA3fh6XKjvFjr0jMuGZQxaecZ6pudRVXqlPDwufUYKOAeWcXG6QU3GZMQrGYtBBJzZ5Iw0GQ2/ZQE4cXSwjxaGKv3QnzJIoOu1SQzJR0GkDqNlKZuyp7EM/15rKPWnC3oNKpW7W7wWPiL5pHGM8w6pDuPGLqlDyEHUDCaeo7VwkH6CXcCEeoWSVbAPLy/bEKVASCnhmyhiNge7yvzEPwgJpTV+akZ42noT8q1U9PEU9b9zXkpAtj/yxBwkuA52Dpp4JsQW"
+    "UpdatedAt": "2026-12-03T15:12:08.5087628+08:00"
   },
   {
     "UserCode": "1D4A-C235-79A5-A95F-29E2-6722-89FB-1AA2",
@@ -74,8 +81,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-01T10:37:42.6856435+08:00",
-    "Signature": "B30KkSeMgnkgxaedRfkswHJD7qlYccUKVHZZJ5xrx68GhwijxRmCFI9cSWgcgX7MiVv7TVwhwSQe0JFzHCuJgUMf+tFQO23ZDXL67tKrJaQa9UpIUr6v8ggt8P15qDuj5+pkm1kWX8ndqa6CeXLkPZpe2B7A8D8jSkgO53j9MabD67TrUIUgbShsTQ8gTOcfnZ18ML7IwPJl74fQnc2wKXoW9DMUF5CLJ+WwsgoqMfqiHDWUEHPNme9JtzQ2neyJBDCbNBoCzvj/NM0SZbLKxPc0yLa+NM0hs+DeSEATMPo3oMs2tk9I+XucpcvdBH7N4aiAKHLPyRmvwVTcrW5X6TystScqRKPyDA/34O4hZ+tT5omBjJJTOB3C24P1863q8hFIL6PziJe1g+cFxdihzHYoYt9LHCHtr9iDHVk79AEJldVWdFQ2mwCELGuU7FwvlWj4k5Qf2KhicUOK/pH4NjX6hGl2Wnz4/4Bl6DdQG6BVJEtIBj13qibCdPdTcCZN"
+    "UpdatedAt": "2026-12-01T10:37:42.6856435+08:00"
   },
   {
     "UserCode": "7AF6-BD0F-DA98-A86A-C87C-51A3-9438-4D50",
@@ -87,8 +93,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-01T09:12:59.2794516+08:00",
-    "Signature": "U4326kA6K81nm0iQWauWFSDvKHBAI636khAJ8jhofAAi4a1X12a8oY/1cvuVDrNvFGZXp/N6kq3KL9eoehn6J02Crr6BuKzTwm3u303ig/VMY1m3JFParyGVp6YTOhOgxfw/DpYgtnpeqcHoZZv+b02dlTw60JUPkSIWWKD8i9nxzFKCVJ115/WGsauCqf6u+SYKerJy+HTyY4RdWS6IN3u+QqDJYLVFKiIyxcsSEGmvb1dERvltud/EdoVvqRsP3zghvIPlNAXtoPFMoLIbbuDg3B9rsp26BDfrHT6luLSZAy4N9AZIxgUsoeyxZcubZaoBhIkzJchVtQuTFft8A5/I18ma2sIjOTzRscbVFnu4Z1NCWxDxEQZfZqVIHXjiX6lZ1onG5aL4DpHM2b+TQu0wFDKolbY5YEJtGfjXFtdaGJ2JHEsOf91osFMMuNWcoSyvhhgDP6E7wDfOAIJw6J+qDNmwI+c2HLCX0ha3QuI79EeLl+q5yzOnhc9QVMIm"
+    "UpdatedAt": "2026-12-01T09:12:59.2794516+08:00"
   },
   {
     "UserCode": "EC9E-1DD9-C01B-CDD9-DCB6-2499-A69D-F42E",
@@ -100,8 +105,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-30T10:56:28.3185988+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-30T10:56:28.3185988+08:00"
   },
   {
     "UserCode": "063E-3291-79E9-DFA8-0B7C-5701-D747-8644",
@@ -113,8 +117,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-28T12:23:46.0238803+08:00",
-    "Signature": "Ge34dklNxOlkRs4EC2GYx3wWI5b0hRoZ6FaP9x3vttboTOcuRMlKrMbSuFy68y+g4+c9DcIUl6XJh/BLhjpCtoeaHDGlJhA9iqh/22mB75LlEXyqjAfV7RivHC7k/RqZNGMhswZmcGV5/D2sVlMppEBty0KHGGeLjQzrYSt01PegRKwNfzHpScDlwKrJA2WfS8f0OVkh1Rn2BIE1xdKtXKn08FwJwknZrzwBoZRloISbNt4DB9/VKZrqvmVt3FZ9VHwwQITssKpQ/VZC+F2IQaRfESBpRV5pFSig5kEfd+W2NCe8GqFXAYYfRYtRnZ85IH+sjioG0zLl0wWiQeEUJy1K0VGVXt7gd1PVlG9WL4pWJi/ruvuYs0Ir1u+Z9JXgRsHjYPa313Rz896MZlHD0INM1CChdxxgDPEmYcfFMtp31B82DZIG1bmWbqDYD9vval6nDBqdss0iqOkeMvAn259Uuyp3DjD0NvjKwUmW5WPMuqwZ6BCBS+XYEcza0d1k"
+    "UpdatedAt": "2026-11-28T12:23:46.0238803+08:00"
   },
   {
     "UserCode": "8B51-01AA-CBDA-A1E6-C88D-B85B-7E1A-20CA",
@@ -126,8 +129,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-27T16:52:05.4617645+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-27T16:52:05.4617645+08:00"
   },
   {
     "UserCode": "7E0F-6298-7885-8D73-12EC-B7E3-21C7-073F",
@@ -139,8 +141,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-27T15:17:48.2163882+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-27T15:17:48.2163882+08:00"
   },
   {
     "UserCode": "19F2-FD51-073D-4D9F-4DAD-2557-0F4F-1D0E",
@@ -152,8 +153,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-25T14:13:01.4169939+08:00",
-    "Signature": "awFJuL4gCDAmrPvBnQVhr0OQi1lqSp1Gz8+IAfG22Bvdo3ujyGFgF+VS/rAwVSxpHSy5mhiEvekB6mpj1yeTPUu2Q4XcyvzYOITnTzetuMUJ/mvN169XC3tgBVp8mhWd9xlGmGIws5MepMlR4iVeO+8ov9PIqWPUrFd9dWpjeEU8WCJI4zGetanJD+eGOz+UUqj1MITLA+YjG9ZgRap7edB/TQTkycYGipRtsXQG2KXDWO4v/j7p3Fb8rej0MMRLjFhOgmKDlSuM1w0mwMC1N55WlElZa3FqpBBjdSkx2sjo5d4TGEKscZXq5wcuYibDzC2wgOSRB9rJA0zJNu4sZiKrncFNWb2p/YuuiMS3uXtFWVLwjlAzi9dAqH4LFAZLG9qIn12plcvOcGmfVov1Kco1Lm1nvi3WDOaob/OxnagLhNrtl9kEunmKE/9tIpOJcSFozbdyycT0EVuhmOUpbJsxV2ShpknpLGwydUFGD2Q2+y/9rl/cl5y5HnWghccA"
+    "UpdatedAt": "2026-11-25T14:13:01.4169939+08:00"
   },
   {
     "UserCode": "FEEC-40B7-400E-FA09-F8E2-2CBC-CB7F-8335",
@@ -165,8 +165,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-24T15:27:42.5989463+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-24T15:27:42.5989463+08:00"
   },
   {
     "UserCode": "20D4-EF20-0CD1-2362-1CE2-6D8E-03F4-D8D8",
@@ -178,8 +177,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-24T15:20:31.0182812+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-24T15:20:31.0182812+08:00"
   },
   {
     "UserCode": "0F74-5333-004D-206D-266A-1CC2-B7C0-19A9",
@@ -191,8 +189,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-24T14:16:00.1152284+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-24T14:16:00.1152284+08:00"
   },
   {
     "UserCode": "18AD-3608-B02E-8B10-2CA2-C7EE-DD92-F12D",
@@ -204,8 +201,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-20T15:53:50.1624311+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-20T15:53:50.1624311+08:00"
   },
   {
     "UserCode": "7C49-6EB3-EA11-166D-7DB2-DBDA-D64A-1FFF",
@@ -217,8 +213,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-20T15:54:02.862321+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-20T15:54:02.862321+08:00"
   },
   {
     "UserCode": "3605-39F4-6898-0883-1C16-412C-C372-F34B",
@@ -230,8 +225,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-20T09:37:42.1147783+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-20T09:37:42.1147783+08:00"
   },
   {
     "UserCode": "4D12-5D8C-39EB-9C57-7FD2-E473-3FA6-142C",
@@ -243,8 +237,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-19T10:08:40.0004281+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-19T10:08:40.0004281+08:00"
   },
   {
     "UserCode": "BE10-E154-1C55-0C66-FE18-1585-FDC2-60A1",
@@ -256,8 +249,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-19T12:53:16.0737078+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-19T12:53:16.0737078+08:00"
   },
   {
     "UserCode": "24EA-E7F3-0323-3534-885D-C9BE-BF88-E024",
@@ -269,8 +261,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-17T14:55:16.3299067+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-17T14:55:16.3299067+08:00"
   },
   {
     "UserCode": "F820-4322-3F42-CE81-873E-177A-D2AA-710F",
@@ -282,8 +273,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-16T19:34:25.6631993+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-16T19:34:25.6631993+08:00"
   },
   {
     "UserCode": "80B9-27F0-01CF-8E3B-9A7D-3A36-B008-C7A3",
@@ -295,8 +285,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-16T17:54:47.6790931+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-16T17:54:47.6790931+08:00"
   },
   {
     "UserCode": "FA92-3B29-3146-4D5E-574C-2AC6-DDEE-3EA6",
@@ -308,8 +297,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-16T14:39:26.9388767+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-16T14:39:26.9388767+08:00"
   },
   {
     "UserCode": "24C4-D37D-4599-3239-1321-FE9A-75FC-2768",
@@ -321,8 +309,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-16T13:47:21.13359+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-16T13:47:21.13359+08:00"
   },
   {
     "UserCode": "FD28-79BE-361F-D787-39D0-1721-4D28-8D4C",
@@ -334,8 +321,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-20T13:51:53.1134832+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-20T13:51:53.1134832+08:00"
   },
   {
     "UserCode": "6DE2-5B1B-4147-DA35-B833-269C-61EB-5F5C",
@@ -347,8 +333,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-13T16:13:50.2281062+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-13T16:13:50.2281062+08:00"
   },
   {
     "UserCode": "3908-9F65-0C33-B3EE-4F9D-5D31-70C1-775B",
@@ -360,8 +345,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 2,
-    "UpdatedAt": "2026-11-13T14:45:38.1861349+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-13T14:45:38.1861349+08:00"
   },
   {
     "UserCode": "E7BF-3D28-0390-6004-477C-C587-1292-B675",
@@ -373,8 +357,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-13T11:07:23.9399093+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-13T11:07:23.9399093+08:00"
   },
   {
     "UserCode": "415D-9C5E-E142-1E9F-4BE2-E631-1413-773A",
@@ -386,8 +369,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-13T09:00:58.1287056+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-13T09:00:58.1287056+08:00"
   },
   {
     "UserCode": "5386-203B-38C8-6B25-D413-5950-D34B-A820",
@@ -399,8 +381,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-12T13:10:56.0081677+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-12T13:10:56.0081677+08:00"
   },
   {
     "UserCode": "16E7-88EC-C5B5-077F-4F73-5BAC-BD2C-09FA",
@@ -412,8 +393,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-11T09:28:49.5300453+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-11T09:28:49.5300453+08:00"
   },
   {
     "UserCode": "8EDE-CF65-C3C4-B0BE-9F04-CFFE-F4E1-45EB",
@@ -425,8 +405,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 2,
-    "UpdatedAt": "2026-11-10T16:58:22.3556724+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-10T16:58:22.3556724+08:00"
   },
   {
     "UserCode": "AC39-8C47-D2CF-FF4A-3395-3020-0EE7-5223",
@@ -438,8 +417,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 2,
-    "UpdatedAt": "2026-11-10T15:29:22.5509976+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-10T15:29:22.5509976+08:00"
   },
   {
     "UserCode": "4A87-E5F3-BA01-E0AD-27C2-2970-4CA2-33F7",
@@ -451,8 +429,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-10T09:58:36.8510525+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-10T09:58:36.8510525+08:00"
   },
   {
     "UserCode": "A170-7C50-AF71-64B3-DD7E-2513-1F0E-572D",
@@ -464,8 +441,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-09T14:25:08.7815083+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-09T14:25:08.7815083+08:00"
   },
   {
     "UserCode": "D5C9-B997-E7A2-14C0-5138-CE72-B35C-32E3",
@@ -477,8 +453,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-09T10:03:49.6078376+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-09T10:03:49.6078376+08:00"
   },
   {
     "UserCode": "AC89-2556-03F0-AEDC-8F06-84E9-1D47-EF73",
@@ -490,8 +465,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-06T14:35:17.1806651+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-06T14:35:17.1806651+08:00"
   },
   {
     "UserCode": "CD58-6DC8-9B31-5293-CEEC-86FD-48F0-DE2E",
@@ -503,8 +477,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-06T14:26:38.8934969+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-06T14:26:38.8934969+08:00"
   },
   {
     "UserCode": "2083-45C7-1311-2153-6C5D-13BF-C565-D5AD",
@@ -516,8 +489,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-06T13:49:29.5575179+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-06T13:49:29.5575179+08:00"
   },
   {
     "UserCode": "A921-67FE-1B79-7E7A-EF99-8987-A6AE-82BA",
@@ -529,8 +501,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-06T13:46:56.3275175+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-06T13:46:56.3275175+08:00"
   },
   {
     "UserCode": "A7C0-1AA6-18EF-9EB1-92A0-AF0E-27D3-4125",
@@ -542,8 +513,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-06T10:47:43.767415+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-06T10:47:43.767415+08:00"
   },
   {
     "UserCode": "165B-8092-7E45-4300-5A99-01C8-A760-58D7",
@@ -555,8 +525,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-05T15:43:14.6913884+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-05T15:43:14.6913884+08:00"
   },
   {
     "UserCode": "DC96-C5E2-B3C5-158F-C971-79DE-17EF-1798",
@@ -568,8 +537,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-03T16:52:19.4193564+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-03T16:52:19.4193564+08:00"
   },
   {
     "UserCode": "4677-9A39-F611-7C4B-2F67-BD55-DB49-961B",
@@ -581,8 +549,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-03T15:31:26.9770858+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-03T15:31:26.9770858+08:00"
   },
   {
     "UserCode": "826C-AAA0-50F5-C84D-128C-D89B-25C8-6E2D",
@@ -594,8 +561,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-03T15:23:07.691201+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-03T15:23:07.691201+08:00"
   },
   {
     "UserCode": "8B62-A73F-16AA-4250-6A78-29A2-6C29-1B04",
@@ -607,8 +573,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-02T17:36:07.9779128+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-02T17:36:07.9779128+08:00"
   },
   {
     "UserCode": "588F-E329-C64C-351E-AF68-52CD-48CB-62AD",
@@ -620,8 +585,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-02T17:22:54.271408+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-02T17:22:54.271408+08:00"
   },
   {
     "UserCode": "D92A-42F8-D58B-8B50-A8AC-63CA-26C1-720D",
@@ -633,8 +597,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-02T14:50:07.7777407+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-02T14:50:07.7777407+08:00"
   },
   {
     "UserCode": "38A6-B80A-FAC1-B92B-BDE8-541E-7F1D-DFCD",
@@ -646,8 +609,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-02T13:22:04.1060992+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-02T13:22:04.1060992+08:00"
   },
   {
     "UserCode": "1409-EC72-250F-6EF5-2EDD-D38B-B4F9-0489",
@@ -659,8 +621,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-30T14:43:42.9843904+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-30T14:43:42.9843904+08:00"
   },
   {
     "UserCode": "8066-7542-27BD-883A-A23F-A4A8-EDF1-B4D1",
@@ -672,8 +633,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-30T13:47:25.6665245+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-30T13:47:25.6665245+08:00"
   },
   {
     "UserCode": "698D-485B-3EC7-D4AB-21EC-B6C7-A03B-D450",
@@ -685,8 +645,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-30T11:04:50.6697534+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-30T11:04:50.6697534+08:00"
   },
   {
     "UserCode": "54DF-A719-A2BE-9069-77B0-EFE4-AD91-6883",
@@ -698,8 +657,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-30T10:46:10.0522229+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-30T10:46:10.0522229+08:00"
   },
   {
     "UserCode": "5D4C-5D80-6F3D-E18E-4AA7-6C52-F61A-5215",
@@ -711,8 +669,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-11-16T14:45:26.7093946+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-16T14:45:26.7093946+08:00"
   },
   {
     "UserCode": "A775-508B-829D-DFBB-EF06-7E66-1BC4-3437",
@@ -724,8 +681,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-29T19:15:41.8633769+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-29T19:15:41.8633769+08:00"
   },
   {
     "UserCode": "7968-DB8C-B5B0-BF25-1FF2-4E89-6BD3-627B",
@@ -737,8 +693,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-29T19:08:56.7638991+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-29T19:08:56.7638991+08:00"
   },
   {
     "UserCode": "CFDB-8563-E5C0-316D-02E5-98D3-E1B4-1A0C",
@@ -750,8 +705,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-29T18:53:15.0352452+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-29T18:53:15.0352452+08:00"
   },
   {
     "UserCode": "690F-A029-F04D-C46D-C0C5-6829-EB9D-10B4",
@@ -763,8 +717,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-29T18:24:33.5808165+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-29T18:24:33.5808165+08:00"
   },
   {
     "UserCode": "BD2E-91C9-5544-9598-AE1B-4C96-A88A-B2BE",
@@ -776,8 +729,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 2,
-    "UpdatedAt": "2026-10-29T16:53:53.9921198+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-29T16:53:53.9921198+08:00"
   },
   {
     "UserCode": "000A-9784-3718-0760-3342-1B9A-4C94-1B2E",
@@ -789,8 +741,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 4,
-    "UpdatedAt": "2026-12-03T14:46:41.9844359+08:00",
-    "Signature": "r/QvrtLAbPM6FY7wTx8sv5RKUka+xc3l7ypbxWCm+gFAdkWuEa4CdPWdI0ykL0aoB/VSECos6d9Z8SfWE5zRtvsmu5WPYplpBa2L7pKleYQJxjH5RD8xZSz8dlurrXldbYSr2NrhS6qOAcoqaTMxCU+tf+hcF8aL2AS3nEcf9CawanA71h23lwVkL4li9YsVfLBcLeQr+dy9gRk0LPUdJyX/hDCdM7WihVFNGYX+/MIIvQsl/IPn2XrnVagCv7CuHsSW4zZJhmG68FtWa/MFEJ+MDU5HGv+uawP2Xyd+0AB3NBA5LSvK7BuaTjZY6kDLG5Z1gGIDtjGLTyPkF/fERzZ0LmA63rxXLCbyN+UO9SZMmY355blWAsWbJNXmfo1fFwgCZDnarlI08RpqxIF+WVF9hWu/mIa+eerhlGeeV6OubRsr2bjQXMvauxrfdaC5/o5Vo7ELGAqhOYmavKbHF1X3iuRjn+PdIGYDenPdWCcw668lSVnS8A7lsBoCrxEd"
+    "UpdatedAt": "2026-12-03T14:46:41.9844359+08:00"
   },
   {
     "UserCode": "5844-ABB3-199F-606D-239F-46E6-3160-58D0",
@@ -802,8 +753,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-12T15:44:49.1388825+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-12T15:44:49.1388825+08:00"
   },
   {
     "UserCode": "7C49-6EB3-EA11-166D-7DB2-DBDA-D64A-1FFF",
@@ -815,8 +765,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 3,
-    "UpdatedAt": "2026-11-20T15:52:28.3976287+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-11-20T15:52:28.3976287+08:00"
   },
   {
     "UserCode": "DA8C-348A-B75C-7B45-DCF6-5A0C-6C40-D2B7",
@@ -828,8 +777,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-28T16:47:07.1454401+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-28T16:47:07.1454401+08:00"
   },
   {
     "UserCode": "586E-2035-08F9-5941-7EA8-8622-B23F-65EE",
@@ -841,8 +789,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-09-29T15:16:07.2363532+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-09-29T15:16:07.2363532+08:00"
   },
   {
     "UserCode": "6894-27DF-F9C2-DAE0-D0F6-AA46-E97B-51E7",
@@ -854,8 +801,7 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-09T09:26:38.2736938+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-09T09:26:38.2736938+08:00"
   },
   {
     "UserCode": "D447-59E8-E825-98E2-1236-AD2B-B271-6F3B",
@@ -867,7 +813,6 @@
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-10-04T19:26:09.4721686+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-10-04T19:26:09.4721686+08:00"
   }
 ]
