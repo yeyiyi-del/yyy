@@ -1,5 +1,18 @@
 [
   {
+    "UserCode": "631D-3FD8-A098-729C-6A2B-DC38-A8EF-554A",
+    "DeviceNumber": "DEV-01B4-C191-F304",
+    "MachineSerialNumber": "M2-705F9D1D6983C366056091405EF8C1A9C91C1213F889F87F08E6DD19518512D5",
+    "AuthorizationTime": null,
+    "IsAuthorized": false,
+    "InstallCode": "CTMZPLIGUS",
+    "IsLocked": false,
+    "LockReason": "",
+    "PolicyVersion": 1,
+    "UpdatedAt": "2026-12-25T17:09:11.2816682+08:00",
+    "Signature": null
+  },
+  {
     "UserCode": "97C5-B11A-97EC-C7C0-969A-9336-C29A-796A",
     "DeviceNumber": "DEV-0A34-95A4-6D75",
     "MachineSerialNumber": "M2-D7C8EFA8713FA03041298FA590ECEB1764E12C6607A49D01B2A0F9DB1443ECF1",
