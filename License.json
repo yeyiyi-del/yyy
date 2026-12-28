@@ -1,5 +1,18 @@
 [
   {
+    "UserCode": "3379-CC71-3A22-B1C4-F9CC-B0DA-1EE2-95AC",
+    "DeviceNumber": "DEV-2854-7795-CAE9",
+    "MachineSerialNumber": "M2-1AB9BC5591CD95C5626C7EEAAE3315F8CF2229CA51FAD1FCAE9106FE5C82470E",
+    "AuthorizationTime": null,
+    "IsAuthorized": false,
+    "InstallCode": "CTMZPLIGUS",
+    "IsLocked": false,
+    "LockReason": "",
+    "PolicyVersion": 1,
+    "UpdatedAt": "2026-12-28T09:46:57.3464243+08:00",
+    "Signature": null
+  },
+  {
     "UserCode": "AEDA-4BDC-ED81-E317-04AB-7E2E-95FB-2539",
     "DeviceNumber": "DEV-B149-087C-C224",
     "MachineSerialNumber": "M2-A0E246FA23D9DB12C8535878F6ECAFD1835467E8D7491B5D1B2DF28023746DB7",
