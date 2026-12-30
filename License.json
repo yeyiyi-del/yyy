@@ -3,14 +3,14 @@
     "UserCode": "5BA2-9699-E8A9-B4C3-BBCC-8BAA-A03B-1883",
     "DeviceNumber": "DEV-2F99-8995-7537",
     "MachineSerialNumber": "M2-CC31387D2650EFF3E8461FEA2122BB205B335BB8756D137EDF3E83854E7F5C91",
-    "AuthorizationTime": null,
-    "IsAuthorized": false,
+    "AuthorizationTime": "2026-12-31T23:59:59+08:00",
+    "IsAuthorized": true,
     "InstallCode": "CTMZPLIGUS",
     "IsLocked": false,
     "LockReason": "",
     "PolicyVersion": 1,
-    "UpdatedAt": "2026-12-30T11:09:01.2150656+08:00",
-    "Signature": null
+    "UpdatedAt": "2026-12-30T11:24:17.7395595+08:00",
+    "Signature": "RUKNY6kdDnaTB+HOiq8eApTWuG/0tZOyluSx9yzW2ltH4tu+uZd/YDU6jc6A+ushjpcrBX/HMgg/aXje+UT74RxYb9Z2XMs+Fmm465sRd9EBvJxjnzWY+xoaQ4kjVQzqTprPTs2eB7dK4Qxxjz95TI3yXAvM/f1TfsQWGAHIHF2kvlKAXMTeinttYuOhbV12Fe4ayjd7CywGqFuhW3W5ozuQOxZnldOEM69EzJgxRjByxrHEIXbGVsXq9qzTWvKcGm4TBXO6/1OsE+M6rONZky114mxjzX6iCOjB48jpmKKqgknwjkXN0cJEzuMJSBtdIUECIlVOvAVL9htLbF3VbRv7zsMgqIQ6w5MFbwZIyXTEOPMmjIgWCvfdYLa6/8V8pH6SKl8ry0fiQB8G6mNaOGOeYXs59uZGLKGyTUNt1rKqRUsE+EDH1YbTWvim9bONHr0tYDGiIDj870nat0t3J5AFXJG/hCN9FON7u0uGBFj9KyEEerTNFqhsPZziyL+J"
   },
   {
     "UserCode": "3379-CC71-3A22-B1C4-F9CC-B0DA-1EE2-95AC",
